@@ -17,7 +17,7 @@ The application is built using **Flutter**, Google's open-source UI framework, t
 ## Technologies Used
 - **Framework:** Flutter
 - **Programming Language:** Dart
-- **IDE:** Visual Studio Code / Android Studio
+- **IDE:** Visual Studio Code 
 - **Version Control:** Git and GitHub
 
 ## Project Status
