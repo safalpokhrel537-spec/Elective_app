@@ -133,10 +133,14 @@ class StudentProfile extends StatelessWidget {
                             radius: 30,
                             backgroundColor: Colors.blue[100],
 
-                            child: const Icon(
-                              Icons.school,
-                              size: 35,
-                              color: Colors.blue,
+                            child: Image.asset(
+                              'lib/assets/logo.png',
+                              width: 45,
+                              height: 45,
+                              fit:BoxFit.contain,
+                            errorBuilder: (context, error, stackTrace) {
+                                return const Icon(Icons.error, color: Colors.red);  
+                                },
                             ),
                           ),
 
